@@ -11,7 +11,7 @@ import SwiftUI
 struct BasicMVVMApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HousesListView()
         }
     }
 }

@@ -6,17 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		81B4F74C2F9BF7ED00D775E9 /* BasicMVVMApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B4F7492F9BF7ED00D775E9 /* BasicMVVMApp.swift */; };
+		81B4F74D2F9BF7ED00D775E9 /* HouseItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B4F74A2F9BF7ED00D775E9 /* HouseItemView.swift */; };
+		81B4F74E2F9BF7ED00D775E9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81B4F7482F9BF7ED00D775E9 /* Assets.xcassets */; };
+		81B4F7532F9BF86B00D775E9 /* House.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B4F7522F9BF86B00D775E9 /* House.swift */; };
+		81B4F7552F9BF98000D775E9 /* HouseListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B4F7542F9BF98000D775E9 /* HouseListViewModel.swift */; };
+		81B4F75D2F9BFB3500D775E9 /* HousesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81B4F75C2F9BFB3500D775E9 /* HousesListView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		81B4F73A2F9BF7E700D775E9 /* BasicMVVM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BasicMVVM.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81B4F7482F9BF7ED00D775E9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		81B4F7492F9BF7ED00D775E9 /* BasicMVVMApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicMVVMApp.swift; sourceTree = "<group>"; };
+		81B4F74A2F9BF7ED00D775E9 /* HouseItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseItemView.swift; sourceTree = "<group>"; };
+		81B4F7522F9BF86B00D775E9 /* House.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = House.swift; sourceTree = "<group>"; };
+		81B4F7542F9BF98000D775E9 /* HouseListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseListViewModel.swift; sourceTree = "<group>"; };
+		81B4F75C2F9BFB3500D775E9 /* HousesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HousesListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		81B4F73C2F9BF7E700D775E9 /* BasicMVVM */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BasicMVVM;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		81B4F7372F9BF7E700D775E9 /* Frameworks */ = {
@@ -32,7 +39,7 @@
 		81B4F7312F9BF7E700D775E9 = {
 			isa = PBXGroup;
 			children = (
-				81B4F73C2F9BF7E700D775E9 /* BasicMVVM */,
+				81B4F74B2F9BF7ED00D775E9 /* BasicMVVM */,
 				81B4F73B2F9BF7E700D775E9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,43 @@
 				81B4F73A2F9BF7E700D775E9 /* BasicMVVM.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		81B4F74B2F9BF7ED00D775E9 /* BasicMVVM */ = {
+			isa = PBXGroup;
+			children = (
+				81B4F7492F9BF7ED00D775E9 /* BasicMVVMApp.swift */,
+				81B4F74F2F9BF7F100D775E9 /* Model */,
+				81B4F7502F9BF7F900D775E9 /* ViewModels */,
+				81B4F7512F9BF7FE00D775E9 /* Views */,
+				81B4F7482F9BF7ED00D775E9 /* Assets.xcassets */,
+			);
+			path = BasicMVVM;
+			sourceTree = "<group>";
+		};
+		81B4F74F2F9BF7F100D775E9 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				81B4F7522F9BF86B00D775E9 /* House.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		81B4F7502F9BF7F900D775E9 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				81B4F7542F9BF98000D775E9 /* HouseListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		81B4F7512F9BF7FE00D775E9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				81B4F75C2F9BFB3500D775E9 /* HousesListView.swift */,
+				81B4F74A2F9BF7ED00D775E9 /* HouseItemView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +103,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				81B4F73C2F9BF7E700D775E9 /* BasicMVVM */,
 			);
 			name = BasicMVVM;
 			packageProductDependencies = (
@@ -109,6 +150,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				81B4F74E2F9BF7ED00D775E9 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +161,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				81B4F74C2F9BF7ED00D775E9 /* BasicMVVMApp.swift in Sources */,
+				81B4F7532F9BF86B00D775E9 /* House.swift in Sources */,
+				81B4F75D2F9BFB3500D775E9 /* HousesListView.swift in Sources */,
+				81B4F74D2F9BF7ED00D775E9 /* HouseItemView.swift in Sources */,
+				81B4F7552F9BF98000D775E9 /* HouseListViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
